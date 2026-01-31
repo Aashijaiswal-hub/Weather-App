@@ -18,7 +18,7 @@ export default function WeatherApp() {
 
     return(
         <div style = {{textAlign: "center"}}>
-            <h2>Weather App by Rudy</h2>
+            <h2>Weather App by Aashi</h2>
             <SearchBox updateInfo={updateInfo}/>
             <InfoBox info={weatherInfo}/>
         </div>
